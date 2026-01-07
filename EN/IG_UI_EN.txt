@@ -1,0 +1,10 @@
+/* ha-ves Skills Diary License (Non-Commercial)
+ * Copyright (c) 2022-2026 ha-ves
+ * This file is part of the Skills Diary mod.
+ * The full license should accompany this distribution.
+ */
+
+
+IG_UI_EN = {
+    IGUI_ItemCat_ExpBook = "Skills Diary"
+}
