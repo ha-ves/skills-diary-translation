@@ -126,16 +126,32 @@ Sandbox_[CODE] = {
 
 ## 📤 Submitting Your Translation
 
+**Via Pull Request:**
 1. **Test** your translation in-game
 2. **Fork** this repository
 3. **Create** a new branch for your translation
 4. **Add** your translated files
 5. **Submit** a pull request
 
+**Via Direct Submission:**
+- If you prefer not to use Git, you can contact the author directly
+
 **Please include:**
 - ✅ Language name and code
-- ✅ Your translator name/credit (optional)
+- ✅ Your preferred credit notice (name/username)
 - ✅ Any notes about regional variations or alternatives
+
+---
+
+## 📜 License & Copyright
+
+By contributing translations to Skills Diary (unless requested otherwise via direct submission), you agree that:
+
+- **You retain copyright** of your contributions and your credit notice.
+- You grant the mod author a **perpetual, irrevocable, worldwide, royalty-free license** to use, modify, distribute, sublicense, and **relicense** your contributions under different terms
+- Your contributions are provided voluntarily and without expectation of compensation
+
+All contributions must comply with the [Project Zomboid Modding Policy](https://projectzomboid.com/blog/modding-policy/).
 
 ---
 
