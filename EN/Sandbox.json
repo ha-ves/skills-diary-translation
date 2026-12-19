@@ -1,0 +1,21 @@
+{
+    "Sandbox_SkillsDiary": "Skills Diary",
+
+    "Sandbox_SkillsDiary_AllowSelfGain": "Allow Self Gain",
+    "Sandbox_SkillsDiary_AllowSelfGain_tooltip": "Allow gaining experience from your own Skills Diary.",
+
+    "Sandbox_SkillsDiary_SaveMaxSkillLevel": "Maximum Saveable Skill Level",
+    "Sandbox_SkillsDiary_SaveMaxSkillLevel_tooltip": "Maximum skill level that can be saved.",
+
+    "Sandbox_SkillsDiary_ExpGainMultiplier": "Experience Gain Multiplier",
+    "Sandbox_SkillsDiary_ExpGainMultiplier_tooltip": "Multiplier for experience gained while using the Skills Diary.",
+
+    "Sandbox_SkillsDiary_ExpSaveMultiplier": "Experience Save Multiplier",
+    "Sandbox_SkillsDiary_ExpSaveMultiplier_tooltip": "Multiplier for experience saved in the Skills Diary.",
+
+    "Sandbox_SkillsDiary_GainTimeMultiplier": "Gain Time Multiplier",
+    "Sandbox_SkillsDiary_GainTimeMultiplier_tooltip": "Multiplier for the time it takes to gain experience.",
+
+    "Sandbox_SkillsDiary_SaveTimeMultiplier": "Save Time Multiplier",
+    "Sandbox_SkillsDiary_SaveTimeMultiplier_tooltip": "Multiplier for the time it takes to save experience."
+}
