@@ -1,3 +1,26 @@
 {
-    "IGUI_ItemCat_ExpBook": "Skills Diary"
+    "IGUI_ItemCat_ExpBook": "Skills Diary",
+    "IGUI_SkillsDiary_Writing": "Writing Experiences",
+    "IGUI_SkillsDiary_NothingToLearn": "I've already learned everything %1 did.",
+    "IGUI_SkillsDiary_NothingToWrite": "I have nothing new to write down here.",
+    "IGUI_SkillsDiary_NoteName": "%1's Note",
+    "IGUI_SkillsDiary_DiaryName": "%1's Diary",
+    "IGUI_SkillsDiary_SkillsOf": "Skills of %1",
+    "IGUI_SkillsDiary_ShiftForInfo": "Press shift for more info",
+    "IGUI_SkillsDiary_Room": "Room",
+    "IGUI_SkillsDiary_LevelsLeft": "%1 levels left",
+    "IGUI_SkillsDiary_WriteTitle": "Write Experiences",
+    "IGUI_SkillsDiary_AddTitle": "Add Experiences",
+    "IGUI_SkillsDiary_ReadTitle": "Read Pages: %1",
+    "IGUI_SkillsDiary_Name": "Name:",
+    "IGUI_SkillsDiary_WriteStatus": "Levels: %1 / %2    Write time: ~%3",
+    "IGUI_SkillsDiary_ReadStatus": "Levels to read: %1    Read time: ~%2",
+    "IGUI_SkillsDiary_SpreadEvenly": "Spread evenly",
+    "IGUI_SkillsDiary_Spread": "Spread:",
+    "IGUI_SkillsDiary_SpreadValue": "%1 / %2 levels  (avg level %3)",
+    "IGUI_SkillsDiary_Clear": "Clear",
+    "IGUI_SkillsDiary_MaxAll": "Max all",
+    "IGUI_SkillsDiary_Info_Write": "<CENTRE> <SIZE:medium> Write Experiences <LINE> <LINE> <SIZE:small> <LEFT> Pick which skill levels to write down. Each sheet holds a set number of skill levels (see the server's Levels per Page); the total is shown as Levels used / capacity. Only whole levels are written: progress toward your next level is not saved. <LINE> <LINE> Set a skill's level by clicking a square, dragging the slider, or with the arrows: [&lt;] and [&gt;] change it by one level, [&lt;&lt;] clears it and [&gt;&gt;] raises it as high as it goes. <RGB:1,0.89,0.38>Gold<RGB:1,1,1> squares are levels you can write, <RGB:0.55,0.8,1>blue<RGB:1,1,1> squares are picked, <RGB:0.5,0.5,0.5>grey<RGB:1,1,1> squares are above your level. <LINE> <LINE> The Spread slider spreads any number of levels across all your skills in proportion to their levels, so you can fill only part of the capacity; [Spread evenly] moves it all the way. [Max all] raises every skill as far as the capacity allows, in list order. [Clear] empties the picks. <LINE> <LINE> Levels are written one at a time, taking turns across skills; if you stop early you keep the levels written so far. <LINE> <LINE> A single sheet becomes a Note, which locks once a write is finished; a Note you stopped early stays open so you can continue it with Add Experiences. A notebook or diary becomes a Diary, which you can keep adding to until it is full. You can change the name before writing.",
+    "IGUI_SkillsDiary_Info_Add": "<CENTRE> <SIZE:medium> Add Experiences <LINE> <LINE> <SIZE:small> <LEFT> Raise the skill levels written in your Diary, or continue a Note you stopped writing early. <RGB:0.45,0.85,0.45>Green<RGB:1,1,1> squares are already written and can't be lowered; <RGB:0.55,0.8,1>blue<RGB:1,1,1> squares are being added; <RGB:1,0.89,0.38>gold<RGB:1,1,1> squares are levels you could add. <LINE> <LINE> Only whole levels are written, and writing time depends on the levels added. If you stop early you keep the levels written so far. A Diary locks when it is full; a Note locks when a write is finished or it is full. <LINE> <LINE> The Spread slider spreads the levels you add across your skills in proportion to what you can still add. You can also rename the Diary here.",
+    "IGUI_SkillsDiary_Info_Read": "<CENTRE> <SIZE:medium> Read Pages <LINE> <LINE> <SIZE:small> <LEFT> Choose which skills to read and up to which level, with the squares, the slider, or the arrows ([&lt;] [&gt;] one level, [&lt;&lt;] none, [&gt;&gt;] everything in the book). The Spread slider reads any number of levels spread across all skills in proportion to what each can still teach you. [Max all] selects everything; [Clear] selects nothing. <RGB:1,0.89,0.38>Gold<RGB:1,1,1> squares are levels you already know, <RGB:0.55,0.8,1>blue<RGB:1,1,1> squares will be read, and the remaining <RGB:1,0.89,0.38>gold-bordered<RGB:1,1,1> squares are in the book but not selected. <LINE> <LINE> Reading time depends on how many levels you read, so reading only what you need is faster. Experience comes in gradually while reading: if you stop early, you keep what you have read so far."
 }

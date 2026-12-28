@@ -1,21 +1,24 @@
 {
     "Sandbox_SkillsDiary": "Skills Diary",
-
     "Sandbox_SkillsDiary_AllowSelfGain": "Allow Self Gain",
-    "Sandbox_SkillsDiary_AllowSelfGain_tooltip": "Allow gaining experience from your own Skills Diary.",
-
+    "Sandbox_SkillsDiary_AllowSelfGain_tooltip": "Let a character learn from a Note or Diary they wrote themselves.",
     "Sandbox_SkillsDiary_SaveMaxSkillLevel": "Maximum Saveable Skill Level",
-    "Sandbox_SkillsDiary_SaveMaxSkillLevel_tooltip": "Maximum skill level that can be saved.",
-
-    "Sandbox_SkillsDiary_ExpGainMultiplier": "Experience Gain Multiplier",
-    "Sandbox_SkillsDiary_ExpGainMultiplier_tooltip": "Multiplier for experience gained while using the Skills Diary.",
-
-    "Sandbox_SkillsDiary_ExpSaveMultiplier": "Experience Save Multiplier",
-    "Sandbox_SkillsDiary_ExpSaveMultiplier_tooltip": "Multiplier for experience saved in the Skills Diary.",
-
+    "Sandbox_SkillsDiary_SaveMaxSkillLevel_tooltip": "Highest level of a skill that can be written down.",
+    "Sandbox_SkillsDiary_LevelsPerPage": "Levels per Page",
+    "Sandbox_SkillsDiary_LevelsPerPage_tooltip": "Skill levels one sheet holds, and reads per page.\\nCapacity = sheets (see Source Sheets) x this.\\nAt 10, a Diary (40 sheets) holds every skill at level 10.\\nExisting items keep their capacity.",
+    "Sandbox_SkillsDiary_SourceSheets": "Source Sheets",
+    "Sandbox_SkillsDiary_SourceSheets_tooltip": "Items that can be written in, as Item=sheets, separated by ; (no commas).\\n1 sheet or less makes a Note, more makes a Diary.\\nOnly listed items work. 0 disables one.\\nCards are not listed by default, e.g. add ;Base.IndexCard=0.5",
     "Sandbox_SkillsDiary_GainTimeMultiplier": "Gain Time Multiplier",
-    "Sandbox_SkillsDiary_GainTimeMultiplier_tooltip": "Multiplier for the time it takes to gain experience.",
-
+    "Sandbox_SkillsDiary_GainTimeMultiplier_tooltip": "Reading time multiplier (0.01 to 100).\\nBase time: one page per Levels per Page levels, at the game's Minutes Per Page.\\nDefault 1.",
     "Sandbox_SkillsDiary_SaveTimeMultiplier": "Save Time Multiplier",
-    "Sandbox_SkillsDiary_SaveTimeMultiplier_tooltip": "Multiplier for the time it takes to save experience."
+    "Sandbox_SkillsDiary_SaveTimeMultiplier_tooltip": "Writing time multiplier (0.01 to 100).\\nSame base time as reading.\\nDefault 1.",
+    "Sandbox_SkillsDiary_DeathDrop": "Death Drop",
+    "Sandbox_SkillsDiary_DeathDrop_tooltip": "What a dead character leaves on their body.\\nDiary: 40 sheets, Note: 1 sheet, each holding Levels per Page per sheet.\\nIf the skills don't fit, they are spread proportionally.",
+    "Sandbox_SkillsDiary_DeathDrop_option1": "Diary (40 sheets)",
+    "Sandbox_SkillsDiary_DeathDrop_option2": "Note (1 sheet)",
+    "Sandbox_SkillsDiary_DeathDrop_option3": "Nothing",
+    "Sandbox_SkillsDiary_DeathDropMinHours": "Death Drop: Minimum Hours Alive",
+    "Sandbox_SkillsDiary_DeathDropMinHours_tooltip": "In-game hours a character must survive for their death to drop a Diary.\\nShorter lives drop a Note. 0 = off.",
+    "Sandbox_SkillsDiary_DeathDropsPerDay": "Death Drop: Diaries per Player per Day",
+    "Sandbox_SkillsDiary_DeathDropsPerDay_tooltip": "Diary death drops per player account in 24 real hours, across all their characters.\\nFurther deaths drop a Note. 0 = unlimited."
 }
