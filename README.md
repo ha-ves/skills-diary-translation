@@ -24,28 +24,28 @@
 
 ## 📊 Translation Progress
 
-| Language | Code | IG_UI | ItemName | Sandbox | Overall |
-|----------|------|-------|----------|---------|---------|
-| 🇬🇧 English | `EN` | ✅ 100% | ✅ 100% | ✅ 100% | ✅ 100% |
-| 🇫🇷 French | `FR` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇩🇪 German | `DE` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇪🇸 Spanish | `ES` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇮🇹 Italian | `IT` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇵🇹 Portuguese | `PT` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇷🇺 Russian | `RU` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇯🇵 Japanese | `JP` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇰🇷 Korean | `KO` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇨🇳 Chinese (Simplified) | `CN` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇹🇼 Chinese (Traditional) | `CH` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇵🇱 Polish | `PL` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇧🇷 Portuguese (Brazil) | `BR` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇹🇭 Thai | `TH` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇳🇱 Dutch | `NL` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇩🇰 Danish | `DA` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇳🇴 Norwegian | `NO` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇸🇪 Swedish | `SE` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇹🇷 Turkish | `TR` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
-| 🇸🇦 Arabic | `AR` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| Language | Code | ContextMenu | IG_UI | ItemName | Sandbox | Overall |
+|----------|------|-------------|-------|----------|---------|---------|
+| 🇬🇧 English | `EN` | ✅ 100% | ✅ 100% | ✅ 100% | ✅ 100% | ✅ 100% |
+| 🇫🇷 French | `FR` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇩🇪 German | `DE` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇪🇸 Spanish | `ES` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇮🇹 Italian | `IT` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇵🇹 Portuguese | `PT` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇷🇺 Russian | `RU` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇯🇵 Japanese | `JP` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇰🇷 Korean | `KO` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇨🇳 Chinese (Simplified) | `CN` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇹🇼 Chinese (Traditional) | `CH` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇵🇱 Polish | `PL` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇧🇷 Portuguese (Brazil) | `BR` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇹🇭 Thai | `TH` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇳🇱 Dutch | `NL` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇩🇰 Danish | `DA` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇳🇴 Norwegian | `NO` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇸🇪 Swedish | `SE` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇹🇷 Turkish | `TR` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
+| 🇸🇦 Arabic | `AR` | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% | ⬜ 0% |
 
 > [!NOTE]
 > Want to help complete a translation? Check out the [How to Contribute](#-how-to-contribute-a-translation) section below!
@@ -54,15 +54,17 @@
 
 ## 📁 File Structure
 
-Translations are organized by language code in separate folders, each containing three JSON files (B42 format — the game expects `<CODE>/` folders with JSON inside, same convention as vanilla):
+Translations are organized by language code in separate folders, each containing four JSON files (B42 format — the game expects `<CODE>/` folders with JSON inside, same convention as vanilla):
 
 ```
 Translate/
 ├── EN/                 # English (default)
+│   ├── ContextMenu.json
 │   ├── IG_UI.json
 │   ├── ItemName.json
 │   └── Sandbox.json
 └── [CODE]/             # Your language folder (e.g., FR)
+    ├── ContextMenu.json
     ├── IG_UI.json
     ├── ItemName.json
     └── Sandbox.json
@@ -79,7 +81,8 @@ Create a new folder using your language code (e.g., `FR` for French, `ES` for Sp
 
 ### Step 2️⃣: Copy the English Files
 
-Copy all three files from the `EN` folder to your new language folder, keeping their names unchanged:
+Copy all four files from the `EN` folder to your new language folder, keeping their names unchanged:
+- `ContextMenu.json`
 - `IG_UI.json`
 - `ItemName.json`
 - `Sandbox.json`
@@ -90,12 +93,23 @@ Edit only the **values** (the strings on the right of each colon) and keep the *
 
 ```json
 {
-    "IGUI_ItemCat_ExpBook": "Le Votre Traduction",
-    "Sandbox_SkillsDiary_AllowSelfGain": "..."
+    "SkillsDiary.SkillsNote": "Your translation of Skills Note",
+    "SkillsDiary.SkillsDiary": "Your translation of Skills Diary"
 }
 ```
 
 JSON rules: strings must use double quotes, no comments, no trailing commas.
+
+Some values contain codes the game replaces or uses for formatting. **Keep these exactly as they are**, and only translate the text around them:
+
+| Code | Meaning |
+|------|---------|
+| `%1`, `%2`, `%3` | Filled in by the game (a name, a number, a time). You can move them to fit your grammar. |
+| `<LINE>`, `<CENTRE>`, `<LEFT>`, `<SIZE:...>`, `<RGB:...>` | Formatting in the help texts. Keep the spaces around them. |
+| `&lt;` and `&gt;` | Shown as `<` and `>`, the arrow buttons. |
+| `\\n` | Line break in the sandbox tooltips. |
+
+Button names in `[square brackets]` in the help texts should match your translation of the button itself, for example `[Clear]` and `IGUI_SkillsDiary_Clear`.
 
 ### Step 4️⃣: Test Your Translation
 
@@ -106,14 +120,17 @@ JSON rules: strings must use double quotes, no comments, no trailing commas.
 
 ## 📝 What to Translate
 
+### 🖱️ ContextMenu Files
+- Right-click options for reading, writing and adding
+
 ### 🎮 IG_UI Files
-- In-game UI text
+- The skill picker window: titles, buttons and help texts
+- Item tooltips and default item names ("%1's Note", "%1's Diary")
 - Item categories
-- Context menu options
-- Notifications
+- Messages above the character
 
 ### 📖 ItemName Files
-- Display names for the mod's items (Experiences Book, Experiences Paper)
+- Display names for the mod's items (Skills Note, Skills Diary)
 
 ### ⚙️ Sandbox Files
 - Sandbox option names
